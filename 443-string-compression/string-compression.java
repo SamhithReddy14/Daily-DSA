@@ -2,10 +2,10 @@ class Solution {
     public int compress(char[] chars) {
         int n = chars.length ;
         StringBuilder sb = new StringBuilder() ;
-        HashMap<Character,Integer> map = new HashMap<>() ;
-        for(char ch : chars) {
-            map.put(ch,map.getOrDefault(ch,0)+1) ;
-        }
+        // HashMap<Character,Integer> map = new HashMap<>() ;
+        // for(char ch : chars) {
+        //     map.put(ch,map.getOrDefault(ch,0)+1) ;
+        // }
         char c = chars[0] ;
         int count = 1 ;
         for(int i=1 ; i<n ; i++) {
